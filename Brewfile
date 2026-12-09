@@ -1,25 +1,22 @@
 brew "autojump" # replaces "fasd", which has an archived upstream repo
 brew "automake"
-brew "azcopy" # Azure's version of rsync to copy to blob storage for work-stuff
 brew "bitwarden-cli" # LastPass is dead, long live Bitwarden!
 brew "btop" # a prettier htop
 brew "cmake"
 brew "fd"
 brew "gh" # GitHub CLI, needed to delete many of my no-longer-needed forked repos
 brew "git"
-brew "git-delta" # shows a GitHub-style diff, good for seeing draw.io changes
 brew "git-filter-repo"
 brew "git-lfs"
 brew "gnu-sed"
 brew "go"
+brew "hcloud"
 brew "htop"
 brew "hugo"
 brew "iperf3"
 brew "jq"
 brew "neovim"
-brew "openbao"
 brew "opentofu"
-brew "postgresql" # kernel performance dashboard
 brew "python"
 brew "ripgrep"
 brew "ruby-install"

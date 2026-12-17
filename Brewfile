@@ -30,7 +30,7 @@ brew "yq"
 brew "zsh-autosuggestions"
 brew "zsh-completions"
 
-cask "bitwarden"
+# cask "bitwarden" # best installed manually
 cask "claude-code"
 cask "firefox"
 cask "flycut"

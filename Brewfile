@@ -3,6 +3,7 @@ brew "automake"
 brew "bitwarden-cli" # LastPass is dead, long live Bitwarden!
 brew "btop" # a prettier htop
 brew "cmake"
+brew "doctl" # to help manage ns-00.nip.io on DigitalOcean
 brew "fd"
 brew "gh" # GitHub CLI, needed to delete many of my no-longer-needed forked repos
 brew "git"
